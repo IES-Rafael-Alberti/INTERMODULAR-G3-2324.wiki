@@ -11,6 +11,8 @@ Bienvenido a la wiki de INTERMODULAR-G3-2324 !
 
 ## Servidor FTP: 192.168.1.3
 
+El servidor FTP nos servirá para almacenar todos los ficheros de ........
+
 - Test para comprobar si esta instalado.
 - Test para comprobar si tiene la versión mínima recomendada.
 - Test para comprobar el fichero de configuración.
