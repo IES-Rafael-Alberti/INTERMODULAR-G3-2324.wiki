@@ -2,6 +2,7 @@ Bienvenido a la wiki de INTERMODULAR-G3-2324 !
 
 # Direccionamiento
 - 192.168.1.0/24
+
 # Credenciales
 - Usuario: Paco
 - Contraseña: Paco
@@ -15,8 +16,6 @@ Bienvenido a la wiki de INTERMODULAR-G3-2324 !
 - Test para comprobar el fichero de configuración.
 
 ## Servidor HTTP: 192.168.1.4
-
-
 
 ## Servidor MYSQL: 192.168.1.5
 
