@@ -8,15 +8,17 @@ Bienvenido a la wiki de INTERMODULAR-G3-2324 !
 
 # Direccionamiento servidores:
 
-- Servidor FTP: 192.168.1.3
+## Servidor FTP: 192.168.1.3
 
-Test para comprobar la versión del servicio.
+- Test para comprobar si esta instalado.
+- Test para comprobar si tiene la versión mínima recomendada.
+- Test para comprobar el fichero de configuración.
 
-- Servidor HTTP: 192.168.1.4
+## Servidor HTTP: 192.168.1.4
 
-Test para comprobar la versión del servicio.
 
-- Servidor MYSQL: 192.168.1.5
 
-Test para comprobar la versión del servicio.
+## Servidor MYSQL: 192.168.1.5
+
+
 
