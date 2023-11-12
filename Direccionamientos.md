@@ -1,5 +1,3 @@
-Bienvenido a la wiki de INTERMODULAR-G3-2324 !
-
 # Direccionamiento
 - 192.168.1.0/24
 
