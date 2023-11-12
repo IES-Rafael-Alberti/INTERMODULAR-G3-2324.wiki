@@ -1,1 +1,1 @@
-awsdasd
+Bienvenido a la wiki de INTERMODULAR-G3-2324 !
