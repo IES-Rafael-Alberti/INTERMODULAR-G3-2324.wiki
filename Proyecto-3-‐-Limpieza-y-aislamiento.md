@@ -1,3 +1,6 @@
+- [Ubuntu](#limpieza-y-aislamiento-en-ubuntu)
+- [Windows](#limpieza-y-aislamiento-en-windows)
+
 # Limpieza y aislamiento en ubuntu
 
 ## Índice
@@ -134,3 +137,105 @@ Aunque hemos elegido la distribución de Linux Ubuntu Server 23.10 para este eje
 
 ![Screenshot_36](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/c8616dd7-0012-4414-9ff3-6ea90f0f6003)
 ![Screenshot_37](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/cb8f640c-75f2-40bb-a731-5a7c7067ffb7)
+
+# Limpieza y aislamiento en Windows
+
+Lo primero que hemos de seleccionar es la instalación con experiencia limitada para que Windows no instale servicios y aplicaciones extras que no necesitamos.
+
+![1](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/64deba10-7ec7-4db2-a8c1-2458adcaadc5)
+
+
+En el siguiente paso es seleccionar que no usemos servicios de ubicación ni tiempo para que no los active.
+
+![2](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/6089c7a4-aacb-4027-aa58-00adec96a56d)
+
+
+Una vez seleccionado que no use servicios de ubicación, si tenemos un ordenador de sobremesa, no necesitaremos activar los servicios de ubicación para encontrar nuestro dispositivo.
+
+![3](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/0dbf30bb-9860-40bc-bd36-2adecd46f89e)
+
+
+Seleccionamos que no queremos los servicios de cortana ya que los vamos a desactivar.
+
+![4](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/7fed3516-5e9e-422a-9629-fd1eb2cb37cc)
+
+## Desinstalación de Bloatware de Windows
+
+Si entramos a agregar o quitar programas, tendremos una seleccióin varia de distintos bloatwares que podemos eliminar de nuestro sistema operativo.
+
+Desinstalamos los programas como OneDrive y Solitario.
+
+![5](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/86a32201-af64-454e-8c01-ae58c5880a6b)
+
+Hacemos lo mismo con sticky notes y Skype. Son programas que no vamos a usar en un sistema preparado solo para internet y ofimatica.
+
+![6](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/795dda4c-f71a-41a5-b853-5f88ca6d7c39)
+
+Paint 3D, peliculas y TV, portal de realidad mixta, recomendaciones y Visor 3D son aplicaciones que no vamos a utilizar en un sistema solo para ofimatica e internet.
+Tu teléfono pese a ser un programa que no vamos a utilizar, Windows no nos deja desinstalarlo.
+
+![7](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/c4cff9da-02a1-4940-b5bc-6efe29ac8139)
+
+No se nos permite desinstalar la aplicación Xbox Game Bar de windows pero si podemos desinstalar Xbox y Xbox Live.
+
+![8](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/0cab9f50-d83e-41e3-bf32-feae2c8699f1)
+
+Además de todo este Bloatware, podemos desinstalar aplicaciones extras como las siguientes en caso de que no vayamos a utilizarlas. Como el tiempo o mapas.
+
+![9](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/7a10c8e8-1ce1-415c-8fea-8f6710d1b246)
+![10](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/fa3099cc-25d1-4cc9-bb0f-6e2c18dca5c0)
+![11](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/c7b2d74b-b95f-4215-8dde-92aa902d0745)
+
+## Desactivación de  características de Windows
+
+Una vez desinstalado todo el Bloatware, podemos quitar  caracterísiticas de Windows entrando en características de Windows.
+
+Caracteríticas como el Cliente de Telnet, el cliente TFTP y el cliente vuebeb desativados por defecto en Windows 10 Pro.
+
+Desactivamos Escritor de documentos XPS de Microsoft. Este programa sirve para leer documentos XPS que ya no se usan.
+
+![12](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/17506686-3065-4af8-a881-9064864ed471)
+
+Podemos desinstalar Internet Explorer 11 puesto que ya no se usa gracias a que tenemos Microsoft Edge de Windows que es el nuevo navegador de Microsoft.
+
+![13](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/1d09e8af-b55d-4b40-935c-83655cb368e3)
+
+Desinstalamos el servicio de Samba ya que no lo vamos a usar y puede ser una gran brecha de seguridad.
+
+![14](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/9abb487c-30f5-40d3-ac9b-0406ea1d7131)
+
+Una vez desactivadas las características que no vamos a necesitar, se nos pedirá que reiniciemos Windows.
+
+## Desactivar Servicios de Windows
+
+Desde configuración de Windows podremos desactivar Bluethoot si lo tenemos activado. Si no lo encontramos, solo tendremos que usar el buscador que se encuentra en configuración.
+Si no se tiene bluethoot en nuestro dispositivo, esto aparecerá desactivado por defecto.
+
+![15](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/32a3a3ed-c51b-4ccd-b751-45a53d598b3c)
+
+Además podremos desactivar el servicio de escritorio remoto que si no lo encontramos podremos usar igualmente el buscador de configuración. Normalmente viene desactivado por defecto.
+
+![16](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/97ed94ed-4e8c-4328-a92e-bff90ebf711c)
+
+Si entramos por el buscador de Windows a Servicios, podremos desactivar una serie de servicios innecesarios. Muchos de los servicios innecesarios ya vienen  desactivados pero otros innecesarios no están desactivados.
+
+Podemos desactivar los servicios de conexión remota de Windows 10 que nos permiten conectarnos a redes de manera remota y viceversa. Al desactivarlo tomamos una capa más de seguridad.
+
+![17](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/2062cd3a-c26b-401b-a65f-954e211adeb9)
+
+Puesto que hemos desinstalado el bloatware de mapas de Windows, podemos desactivar este servicio.
+
+![18](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/a2a8a850-d5b8-46d5-8d40-93e8b725dcff)
+
+Desactivamos el servicio de captura de SNMP para no recibir ataques SNMP.
+
+![19](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/4a17a738-2cee-4b7a-b1a0-0a989d89991c)
+
+El servicio de Fax si no lo estamos utilizando, podemos desactivarlo.
+
+![20](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/5160eb51-00b1-4e43-afd4-a5501f3775da)
+
+Desactivamos Netlogon ya que no vamos a autenticarnos en ningún dominio.
+
+![21](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/5edfc104-a93a-4fa1-af17-613225175946)
+
