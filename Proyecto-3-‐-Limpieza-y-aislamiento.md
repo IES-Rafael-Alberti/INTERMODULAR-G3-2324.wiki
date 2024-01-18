@@ -1,5 +1,6 @@
 - [Ubuntu](#limpieza-y-aislamiento-en-ubuntu)
 - [Windows](#limpieza-y-aislamiento-en-windows)
+- [Reparto de Tareas](#reparto-de-tareas)
 
 # Limpieza y aislamiento en ubuntu
 
@@ -239,3 +240,8 @@ Desactivamos Netlogon ya que no vamos a autenticarnos en ningún dominio.
 
 ![21](https://github.com/IES-Rafael-Alberti/INTERMODULAR-G3-2324/assets/92324278/5edfc104-a93a-4fa1-af17-613225175946)
 
+# Reparto de Tareas
+
+**Redacción, implementación e investigación de medidas en ubuntu**: Juan Manuel Cumbrera López 
+**Redacción, implementación e investigación de medidas en Windows**: Sergio Guerrero Merlo y Christian Romero Oliva (60% y 40%)
+**Maquetado del documento general y unificación**: Christian Romero Oliva
