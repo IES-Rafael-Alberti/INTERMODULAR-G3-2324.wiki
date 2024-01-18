@@ -1,10 +1,11 @@
+# Índice
 - [Ubuntu](#limpieza-y-aislamiento-en-ubuntu)
 - [Windows](#limpieza-y-aislamiento-en-windows)
 - [Reparto de Tareas](#reparto-de-tareas)
 
 # Limpieza y aislamiento en ubuntu
 
-## Índice
+## Pasos
 
 - [Instalación limpia](#instalación-limpia)
 - [Hardening del servidor](#hardening-del-servidor)
