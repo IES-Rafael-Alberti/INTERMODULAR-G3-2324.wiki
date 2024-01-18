@@ -242,6 +242,6 @@ Desactivamos Netlogon ya que no vamos a autenticarnos en ningún dominio.
 
 # Reparto de Tareas
 
-**Redacción, implementación e investigación de medidas en ubuntu**: Juan Manuel Cumbrera López 
-**Redacción, implementación e investigación de medidas en Windows**: Sergio Guerrero Merlo y Christian Romero Oliva (60% y 40%)
-**Maquetado del documento general y unificación**: Christian Romero Oliva
+- **Redacción, implementación e investigación de medidas en ubuntu**: Juan Manuel Cumbrera López 
+- **Redacción, implementación e investigación de medidas en Windows**: Sergio Guerrero Merlo y Christian Romero Oliva (60% y 40%)
+- **Maquetado del documento general y unificación**: Christian Romero Oliva
